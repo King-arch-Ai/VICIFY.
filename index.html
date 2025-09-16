@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VICIFY - Shop your style with gadgets, fashion, and accessories at the best prices in Nigeria.">
+<meta name="keywords" content="VICIFY, Nigeria shopping, gadgets, fashion, accessories">
+<meta name="author" content="VICIFY Team">
+  <title>VICIFY | Shop Your Style</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- In your head -->
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+  <script defer src="script.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <header>
+    <div data-aos="fade-up"> ... </div>
+    <div class="logo">🛍️ VICIFY</div>
+<nav>
+  <!-- Hamburger Button -->
+  <!-- Replace ☰ with an SVG -->
+<button id="menu-toggle" aria-label="Toggle navigation">
+  <svg xmlns="http://www.w3.org/2000/svg" height="28" viewBox="0 -960 960 960" width="28" fill="white">
+    <path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/>
+  </svg>
+</button>
+
+
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#products-container">Products</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+  <div id="g_id_onload"
+       data-client_id="243277835559-53f8bc5sk0ka9k7v9stscifolsuv2icd.apps.googleusercontent.com"
+       data-callback="handleGoogleSignIn"
+       data-auto_prompt="false"></div>
+<span id="welcome-msg"></span>
+
+  <div class="g_id_signin"
+       data-type="standard"
+       data-shape="rectangular"
+       data-theme="outline"
+       data-text="signin_with"
+       data-size="medium"
+       data-logo_alignment="left">
+  </div>
+</li>
+
+      </ul>
+      <div class="cart">
+      🛒 Cart (<span id="cart-count">0</span>)
+      <button onclick="window.location.href='checkout.html'">Cart</button>
+
+    </div>
+    </nav>
+  </header>
+ <section class="video-hero">
+  <video autoplay muted loop playsinline>
+    <source src="Hailuo_Video_Create a high-quality promo vi_408003096175505417 (1).mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <button id="pip-btn" style="position:absolute;top:20px;right:20px;z-index:10;padding:8px 12px;background:#000;color:#fff;border:none;border-radius:5px;cursor:pointer;">
+  📺 PiP Mode
+</button>
+</section>
+
+
+  <section class="banner">
+    <h1>Welcome to VICIFY</h1>
+    <p>Your one-stop shop for gadgets, fashion, and accessories</p>
+  </section>
+
+ <div id="products-container" class="products"></div>
+
+  <div class="quick-view-overlay" id="quick-view-overlay"></div>
+  <div class="quick-view-modal" id="quick-view-modal">
+    <span class="quick-view-close" id="quick-view-close">&times;</span>
+    <img id="modal-image" src="" alt="">
+    <h2 id="modal-title"></h2>
+    <p id="modal-desc"></p>
+    <p id="modal-price" style="font-weight: bold"></p>
+    <button id="modal-add-to-cart">Add to Cart</button>
+  </div>
+
+  <section class="features">
+    <div class="feature">🚚 Free Shipping on orders over ₦50,000</div>
+    <div class="feature">💳 Secure Payment via Paystack</div>
+    <div class="feature">🔁 7-Day Return Policy</div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@vicify.ng</p>
+    <p>Phone: +234 800 123 4567</p>
+  </section>
+
+ <footer class="vicify-footer">
+  <div class="footer-top">
+    <div class="newsletter">
+      <h3>NEW TO VICIFY?</h3>
+      <p>Subscribe to our newsletter for the latest drops and offers</p>
+      <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+      <label>
+        <input type="checkbox" required> I agree to VICIFY's <a href="#">Privacy Policy</a>
+      </label>
+    </div>
+
+    <div class="footer-links">
+      <div>
+        <h4>NEED HELP?</h4>
+        <ul>
+          <li><a href="#contact" target="_blank">Contact Us</a></li>
+          <li><a href="FAQ.html#faq" target="_blank">FAQs</a></li>
+          <li><a href="FAQ.html#policy">Return Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>ABOUT VICIFY</h4>
+        <ul>
+          <li><a href="FAQ.html">Our Story</a></li>
+          <li><a href="FAQ.html">Terms & Conditions</a></li>
+          <li><a href="FAQ.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>SHOP LINKS</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#products-container">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>FOLLOW US</h4>
+        <div class="social-icons">
+          <a href="#"><img src="YT.png" alt="YouTube" /></a>
+          <a href="#"><img src="IG.jpg" alt="Instagram" /></a>
+          <a href="#"><img src="X.jpg" alt="Twitter/X" /></a>
+          <a href="#"><img src="TK.jpg" alt="TikTok" /></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 VICIFY. Built for vibes & value. Lagos 💚</p>
+    <div class="payments">
+      <img src="Paystack-mark-white-twitter.png" alt="Paystack">
+      <img src="VISA.png" alt="Visa">
+      <img src="M" alt="Mastercard">
+      <img src="VERVE.png" alt="Verve">
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
+
+<!-- style.css -->
+<style>
+  html {
+  scroll-behavior: smooth;
+}
+#pip-btn:hover {
+  background: #ff9900;
+  color: #000;
+  transition: all 0.3s ease;
+}
+.quick-view-modal {
+  transform: scale(0.8);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+.quick-view-modal.show {
+  transform: scale(1);
+  opacity: 1;
+}
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    display: none;
+    background: #333;
+    padding: 1rem;
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    width: 200px;
+    border-radius: 8px;
+  }
+  nav ul.show { display: flex; }
+}
+@media (max-width: 768px) {
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    width: 200px;
+    border-radius: 8px;
+    padding: 1rem;
+    transform: translateY(-20px);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease-in-out;
+  }
+  nav ul.show {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+nav ul li a.active {
+  color: #ff9800; /* Change to VICIFY's highlight color */
+}
+nav {
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(8px);
+}
+
+  @media (max-width: 768px) {
+  .video-hero { height: 60vh; }
+  .video-hero video { object-fit: cover; }
+}
+/* Hide hamburger by default (desktop) */
+#menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+  nav ul {
+    display: none;
+    flex-direction: column;
+    background: #333;
+    position: absolute;
+    top: 60px;
+    right: 10px;
+    width: 200px;
+    border-radius: 8px;
+    padding: 1rem;
+  }
+  nav ul.show {
+    display: flex;
+  }
+  #menu-toggle {
+    display: block;
+  }
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+body {
+  background: #f9f9f9;
+  color: #222;
+}
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  border-bottom: 3px solid #555;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #444;
+}
+
+.cart {
+  margin-left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cart button {
+  padding: 6px 10px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cart button:hover {
+  background-color: #ccc;
+}
+header {
+  top: 0;
+  position: sticky;
+  background-color: #333;
+  z-index: 999;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.product {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.product h3 {
+  margin: 10px 0 5px;
+}
+
+.product p {
+  font-size: 14px;
+  color: #555;
+}
+
+.product .price {
+  font-weight: bold;
+  margin: 10px 0;
+}
+.hero {
+backdrop-filter: blur(10px);
+background: rgba(255,255,255,0.1);
+border: 1px solid rgba(255,255,255,0.2);
+}
+.product button {
+  background-color: #111;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.product button:hover {
+  background-color: #333;
+}
+
+.banner {
+  text-align: center;
+  padding: 2rem;
+  background: #fff4e6;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 2rem;
+}
+.product {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.product:hover {
+  transform: scale(1.03);
+}
+.product img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.product-details {
+  padding: 1rem;
+}
+.product-title {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.product-description {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  color: #666;
+}
+.product-price {
+  color: #28a745;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+.add-to-cart {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 0.5rem;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem;
+  background: #eee;
+  flex-wrap: wrap;
+}
+.feature {
+  margin: 1rem;
+  background: white;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+#contact {
+  padding: 2rem;
+  background: #f0f0f0;
+  text-align: center;
+}
+.image-slider {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  background-color: rgba(0,0,0,0.4);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.6);
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+.video-hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.video-hero video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0,0,0,0.5);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 10px;
+  backdrop-filter: blur(4px);
+}
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+.hero-overlay p {
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+.vicify-footer {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 2rem;
+  font-size: 0.9rem;
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  border-bottom: 1px solid #444;
+  padding-bottom: 2rem;
+}
+
+.newsletter {
+  flex: 1 1 300px;
+  margin-bottom: 1.5rem;
+}
+
+.newsletter form {
+  margin: 1rem 0;
+  display: flex;
+}
+
+.newsletter input[type="email"] {
+  padding: 8px;
+  border: none;
+  outline: none;
+  width: 70%;
+  border-radius: 5px 0 0 5px;
+}
+
+.newsletter button {
+  padding: 8px 15px;
+  border: none;
+  background: #ff9900;
+  color: #000;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+}
+
+.footer-links {
+  display: flex;
+  flex: 2 1 600px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.footer-links h4 {
+  margin-bottom: 10px;
+  color: #ff9900;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-links ul li a:hover {
+  color: #fff;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  filter: invert(1);
+}
+
+.footer-bottom {
+  margin-top: 2rem;
+  border-top: 1px solid #333;
+  padding-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom .payments img {
+  height: 25px;
+  margin-right: 10px;
+  filter: grayscale(1) brightness(1.5);
+}
+.product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.quick-view-modal {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      padding: 20px;
+      z-index: 1000;
+      box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+      display: none;
+      max-width: 90%;
+      width: 400px;
+      border-radius: 8px;
+    }
+    .quick-view-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 999;
+      display: none;
+    }
+    .quick-view-modal img {
+      width: 100%;
+      max-height: 200px;
+      object-fit: cover;
+    }
+    .quick-view-close {
+      float: right;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+</style>
+
+<!-- script.js -->
+<script>
+ let currentSlide = 0;
+const slides = document.querySelectorAll(".slide");
+
+function showSlide(index) {
+  slides.forEach((slide, i) => {
+    slide.classList.remove("active");
+    if (i === index) slide.classList.add("active");
+  });
+}
+
+setInterval(() => {
+  currentSlide = (currentSlide + 1) % slides.length;
+  showSlide(currentSlide);
+}, 4000);
+
+document.querySelector('.signin').addEventListener('click', () => {
+  alert("This should open Google Sign-In — not yet wired up.");
+  // TODO: Implement Google Sign-In callback
+});
+
+
+
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+  // slider logic
+  // product rendering
+  // cart logic
+  // sign-in mock logic
+});
+
+const products = [
+  { name: 'Laptop (HP)', price: 450000, desc: 'High-performance laptop for work and gaming.', image: 'laptop.jpg' },
+  { name: 'Football', price: 12000, desc: 'Official match-size football.', image: 'football.jpg' },
+  { name: 'Cooking Pot', price: 7500, desc: 'Durable stainless steel pot.', image: 'pot.jpg' },
+  { name: 'Bluetooth Headset', price: 18000, desc: 'Wireless over-ear headset.', image: 'headset.jpg' },
+  { name: 'Smartphone (Infinix)', price: 105000, desc: 'Latest Android device with great battery.', image: 'phone.png' },
+  { name: 'Spoons (Set of 6)', price: 2500, desc: 'Premium stainless steel spoons.', image: 'spoons.jpg' },
+  { name: 'Acoustic Guitar', price: 50000, desc: 'Classic 6-string acoustic.', image: 'guitar.webp' },
+  { name: 'Drum Set', price: 175000, desc: 'Full drum kit for pros.', image: 'drums.jpg' },
+  { name: 'Smartwatch', price: 29000, desc: 'Tracks fitness and notifications.', image: 'watch.png' },
+  { name: 'Sneakers', price: 35000, desc: 'Comfortable running shoes.', image: 'sneakers.png' },
+  { name: 'Microwave', price: 42000, desc: '800W Microwave oven.', image: 'microwave.jpg' },
+  { name: 'Blender', price: 15000, desc: 'Blend anything, smooth & easy.', image: 'blender.jpg' },
+  { name: 'Refrigerator', price: 210000, desc: 'Energy-saving double door fridge.', image: 'fridge.png' },
+  { name: 'Basketball', price: 9500, desc: 'Outdoor/indoor use.', image: 'basketball.png' },
+  { name: 'Sewing Machine', price: 68000, desc: 'Perfect for tailors.', image: 'sewing.jpg' },
+  { name: 'Tripod Stand', price: 6000, desc: 'Great for phones/cameras.', image: 'tripod.jpg' },
+  { name: 'Camera (DSLR)', price: 320000, desc: 'Canon EOS series.', image: 'camera.jpg' },
+  { name: 'Toaster', price: 7000, desc: '2-slice toaster.', image: 'toaster.jpg' },
+  { name: 'LED Ring Light', price: 8500, desc: 'Perfect for content creators.', image: 'ringlight.jpg' },
+  { name: 'Tablet', price: 80000, desc: '10-inch Android tablet.', image: 'tablet.png' }
+];
+
+let cart = [];
+let loggedIn = false; // Simulated login status
+
+const productsContainer = document.getElementById('products-container');
+const cartCount = document.getElementById('cart-count');
+const cartButton = document.querySelector('.cart');
+
+// Render products
+products.forEach((item, index) => {
+  const productEl = document.createElement('div');
+  productEl.className = 'product';
+  productEl.innerHTML = `
+    <img src="${item.image}" alt="${item.name}">
+    <h3>${item.name}</h3>
+    <p>${item.desc}</p>
+    <p class="price">₦${item.price.toLocaleString()}</p>
+    <button onclick="addToCart(${index})">Add to Cart</button>
+  `;
+  productsContainer.appendChild(productEl);
+});
+
+window.addToCart = function(index) {
+  cart.push(products[index]);
+  cartCount.textContent = cart.length;
+  alert(`${products[index].name} added to cart.`);
+};
+
+cartButton.addEventListener('click', () => {
+  if (cart.length === 0) return alert('Your cart is empty!');
+
+  const wantsToCheckout = confirm("Do you want to checkout? Yes or No");
+  if (wantsToCheckout) {
+    if (!loggedIn) {
+      const loginNow = confirm("You're not signed in. Sign in to your VICIFY account?");
+      if (loginNow) {
+        // Simulate login
+        loggedIn = true;
+        alert("Signed in successfully!");
+        window.location.href = 'checkout.html';
+      }
+    } else {
+      window.location.href = 'checkout.html';
+    }
+  }
+});
+window.addToCart = function(index) {
+  const item = products[index];
+  const existing = cart.find(p => p.name === item.name);
+  if (existing) {
+    existing.quantity += 1;
+  } else {
+    cart.push({ ...item, quantity: 1 });
+  }
+
+  localStorage.setItem('vicify-cart', JSON.stringify(cart)); // <-- THIS IS MANDATORY
+  cartCount.textContent = cart.reduce((sum, p) => sum + p.quantity, 0);
+  alert(`${item.name} added to cart.`);
+};
+
+</script>
+<script>
+  function handleCredentialResponse(response) {
+    const data = parseJwt(response.credential);
+    console.log("Logged in user:", data);
+
+    // Store user info in localStorage
+    localStorage.setItem("vicify-user-name", data.name);
+    localStorage.setItem("vicify-user-email", data.email);
+    localStorage.setItem("vicify-user-pic", data.picture);
+
+    // Redirect or update UI
+    alert(`Welcome, ${data.name}`);
+    location.reload();
+  }
+
+  function parseJwt(token) {
+    const base64Url = token.split('.')[1];
+    const base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');
+    const jsonPayload = decodeURIComponent(atob(base64).split('').map(function(c) {
+      return '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2);
+    }).join(''));
+
+    return JSON.parse(jsonPayload);
+  }
+  const name = localStorage.getItem('vicify-user-name');
+const email = localStorage.getItem('vicify-user-email');
+if (name && email) {
+  document.getElementById('welcome-msg').innerText = `Welcome back, ${name} 👋`;
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const video = document.querySelector('.video-hero video');
+  const pipBtn = document.getElementById('pip-btn');
+
+  pipBtn.addEventListener('click', async () => {
+    if (document.pictureInPictureElement) {
+      await document.exitPictureInPicture();
+    } else {
+      if (video !== document.pictureInPictureElement) {
+        try {
+          await video.requestPictureInPicture();
+        } catch (error) {
+          alert('Your browser does not support PiP or it was blocked.');
+        }
+      }
+    }
+  });
+});
+
+</script>
+
+</script>
+<script>
+  
+  document.addEventListener('DOMContentLoaded', function () {
+    const newsletterForm = document.querySelector('.newsletter form');
+    const emailInput = document.querySelector('.newsletter input[type="email"]');
+    
+    newsletterForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const email = emailInput.value.trim();
+
+      if (!email || !validateEmail(email)) {
+        alert('Please enter a valid email address.');
+        return;
+      }
+
+      // Simulated saving to storage (replace with Mailchimp/EmailJS later)
+      let subscribers = JSON.parse(localStorage.getItem('vicify-subscribers') || '[]');
+      if (subscribers.includes(email)) {
+        alert('You are already subscribed.');
+      } else {
+        subscribers.push(email);
+        localStorage.setItem('vicify-subscribers', JSON.stringify(subscribers));
+        alert(`Thanks for subscribing, ${email}!`);
+        emailInput.value = '';
+      }
+    });
+
+    function validateEmail(email) {
+      // Simple email validation
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    }
+  });
+  window.showQuickView = (index) => {
+      const product = products[index];
+      modalImage.src = product.image;
+      modalTitle.textContent = product.name;
+      modalDesc.textContent = product.desc;
+      modalPrice.textContent = `₦${product.price.toLocaleString()}`;
+      overlay.style.display = 'block';
+      modal.style.display = 'block';
+      modalAdd.onclick = () => alert(`Added ${product.name} to cart!`);
+    };
+
+    closeBtn.onclick = () => {
+      modal.style.display = 'none';
+      overlay.style.display = 'none';
+    };
+
+    overlay.onclick = closeBtn.onclick;
+    productEl.setAttribute('data-aos', 'fade-up');
+productEl.setAttribute('data-aos-delay', index * 100);
+document.getElementById('menu-toggle').addEventListener('click', () => {
+  document.querySelector('nav ul').classList.toggle('show');
+});
+function showQuickView(index) {
+  const product = products[index];
+  document.getElementById('modal-image').src = product.image;
+  document.getElementById('modal-title').innerText = product.name;
+  document.getElementById('modal-desc').innerText = product.desc;
+  document.getElementById('modal-price').innerText = `₦${product.price.toLocaleString()}`;
+  document.getElementById('quick-view-overlay').style.display = 'block';
+  document.getElementById('quick-view-modal').style.display = 'block';
+}
+const navLinks = document.querySelectorAll('nav ul li a');
+navLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    navLinks.forEach(l => l.classList.remove('active'));
+    link.classList.add('active');
+  });
+});
+
+</script>
+
+</script>
